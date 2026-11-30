@@ -6,6 +6,7 @@ function App() {
     <div className="App">
       <h1>감정일기장</h1>
       <img src={emotion1} />
+      
     </div>
   );
 }
